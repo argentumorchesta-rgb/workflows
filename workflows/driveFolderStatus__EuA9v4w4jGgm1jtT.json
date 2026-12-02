@@ -1534,13 +1534,13 @@
   },
   "staticData": {
     "node:Google Drive Trigger2": {
-      "lastTimeChecked": "2026-12-01T03:11:31Z"
+      "lastTimeChecked": "2026-12-02T00:59:56Z"
     },
     "node:Google Drive Trigger": {
-      "lastTimeChecked": "2026-12-01T03:11:32Z"
+      "lastTimeChecked": "2026-12-02T00:59:39Z"
     },
     "node:Google Drive Trigger1": {
-      "lastTimeChecked": "2026-12-01T03:11:32Z"
+      "lastTimeChecked": "2026-12-02T00:59:19Z"
     },
     "node:Schedule Trigger": {
       "recurrenceRules": []
